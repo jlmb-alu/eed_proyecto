@@ -2,13 +2,13 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f4f4f4;
+    background-color: #c22828;
 }
 
 header {
-    background-color: #35424a;
-    color: #ffffff;
-    padding: 20px 0;
+    background-color: #3c9fdd;
+    color: #564141;
+    padding: 25px 0;
     text-align: center;
 }
 
@@ -17,15 +17,15 @@ h1 {
 }
 
 main {
-    padding: 20px;
+    padding: 25px;
 }
 
 section {
-    margin: 20px 0;
-    padding: 15px; 
-    background-color: #ffffff;
+    margin: 25px 0;
+    padding: 10px; 
+    background-color: #14de87;
     border-radius: 5px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
 }
 
 footer {
@@ -35,5 +35,5 @@ footer {
     color: #ffffff;
     position: absolute;
     bottom: 0;
-    width: 100%;
+    width: 80%;
 }
